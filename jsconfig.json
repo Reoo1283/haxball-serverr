@@ -1,0 +1,16 @@
+{
+    "compilerOptions": {
+        "allowJs": true,
+        "checkJs": false,
+        "module": "Node16",
+        "moduleResolution": "Node16",
+        "target": "es2021",
+        "lib": ["es2021"],
+        "skipLibCheck": true,
+        "noEmit": true,
+        "strict": false,
+        "noImplicitAny": false,
+        "types": ["node"]
+    },
+    "include": ["src/**/*.js", "src/**/*.d.ts", "server.js", "tests/**/*.js"]
+}
